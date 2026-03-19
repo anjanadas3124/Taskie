@@ -1,0 +1,52 @@
+.dashboard {
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.dashboard-header {
+  background-color: #2d2d2d;
+  padding: 20px 40px; /* Increased horizontal padding */
+  border-bottom: 1px solid #3d3d3d;
+  display: flex;
+  justify-content: space-between; /* This pushes items to ends */
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+.logout-button {
+  background-color: transparent;
+  color: #ff6b6b;
+  border: 1px solid #ff6b6b;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-left: auto; /* Alternative: this also pushes it to the right */
+}
+
+.logout-button:hover {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.dashboard-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.loading-message {
+  text-align: center;
+  color: #666;
+  padding: 40px;
+}
